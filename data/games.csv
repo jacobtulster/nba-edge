@@ -2930,9 +2930,9 @@ game_id,game_date,datetime_utc,season,postseason,status,status_state,home_team,a
 21718203.0,2026-11-27,2026-11-28T02:30:00.000Z,2026.0,False,Final,final,Portland Trail Blazers,Golden State Warriors,POR,GSW,116,94,
 21718204.0,2026-11-28,2026-11-28T22:00Z,,False,Final,final,Washington Wizards,Orlando Magic,WAS,ORL,91,116,espn
 21718205.0,2026-11-28,2026-11-28T23:00Z,,False,Final,final,Charlotte Hornets,Brooklyn Nets,CHA,BKN,116,118,espn
-21718206.0,2026-11-28,2026-11-29T01:00Z,,False,End of Period,in_progress,Chicago Bulls,Indiana Pacers,CHI,IND,78,84,espn
-21718207.0,2026-11-28,2026-11-29T01:00Z,,False,In Progress,in_progress,Milwaukee Bucks,Oklahoma City Thunder,MIL,OKC,93,85,espn
-21718208.0,2026-11-28,2026-11-29T01:30Z,,False,Halftime,in_progress,Houston Rockets,Philadelphia 76ers,HOU,PHI,62,50,espn
+21718206.0,2026-11-28,2026-11-29T01:00Z,,False,Final,final,Chicago Bulls,Indiana Pacers,CHI,IND,108,107,espn
+21718207.0,2026-11-28,2026-11-29T01:00Z,,False,Final,final,Milwaukee Bucks,Oklahoma City Thunder,MIL,OKC,119,111,espn
+21718208.0,2026-11-28,2026-11-29T01:30Z,,False,Final,final,Houston Rockets,Philadelphia 76ers,HOU,PHI,131,93,espn
 21718209.0,2026-11-29,2026-11-29T21:00:00.000Z,2026.0,False,2026-11-29T21:00:00Z,scheduled,Memphis Grizzlies,Los Angeles Lakers,MEM,LAL,0,0,
 21718210.0,2026-11-29,2026-11-29T21:00:00.000Z,2026.0,False,2026-11-29T21:00:00Z,scheduled,San Antonio Spurs,Boston Celtics,SAS,BOS,0,0,
 21718211.0,2026-11-29,2026-11-29T22:00:00.000Z,2026.0,False,2026-11-29T22:00:00Z,scheduled,Utah Jazz,Phoenix Suns,UTA,PHX,0,0,
