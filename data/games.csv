@@ -2968,10 +2968,10 @@ game_id,game_date,datetime_utc,season,postseason,status,status_state,home_team,a
 21718242.0,2026-12-02,2026-12-03T02:00:00.000Z,2026.0,False,Final,final,Phoenix Suns,Sacramento Kings,PHX,SAC,116,101,
 21718243.0,2026-12-02,2026-12-03T03:30:00.000Z,2026.0,False,Final,final,LA Clippers,Minnesota Timberwolves,LAC,MIN,122,124,
 21718244.0,2026-12-02,2026-12-03T01:00:00.000Z,2026.0,False,Final,final,Atlanta Hawks,Indiana Pacers,ATL,IND,119,127,
-21718245.0,2026-12-03,2026-12-04T00:30Z,,False,Final,final,Miami Heat,Washington Wizards,MIA,WAS,125,121,espn
-21718246.0,2026-12-03,2026-12-04T01:00Z,,False,Final,final,Chicago Bulls,Cleveland Cavaliers,CHI,CLE,104,116,espn
+21718245.0,2026-12-03,2026-12-04T00:30:00.000Z,2026.0,False,Final,final,Miami Heat,Washington Wizards,MIA,WAS,125,121,
+21718246.0,2026-12-03,2026-12-04T01:00:00.000Z,2026.0,False,Final,final,Chicago Bulls,Cleveland Cavaliers,CHI,CLE,104,116,
 21718247.0,2026-12-02,2026-12-03T01:00:00.000Z,2026.0,False,Final,final,San Antonio Spurs,Toronto Raptors,SAS,TOR,120,109,
-21718248.0,2026-12-03,2026-12-04T03:00Z,,False,Final,final,Portland Trail Blazers,Utah Jazz,POR,UTA,118,109,espn
+21718248.0,2026-12-03,2026-12-04T03:00:00.000Z,2026.0,False,Final,final,Portland Trail Blazers,Utah Jazz,POR,UTA,118,109,
 21718250.0,2026-12-12,2026-12-12T22:00:00.000Z,2026.0,False,2026-12-12T22:00:00Z,scheduled,Memphis Grizzlies,Milwaukee Bucks,MEM,MIL,0,0,
 21718251.0,2026-12-12,2026-12-13T00:00:00.000Z,2026.0,False,2026-12-13T00:00:00Z,scheduled,Washington Wizards,Charlotte Hornets,WAS,CHA,0,0,
 21718252.0,2026-12-12,2026-12-13T00:30:00.000Z,2026.0,False,2026-12-13T00:30:00Z,scheduled,Philadelphia 76ers,Orlando Magic,PHI,ORL,0,0,
@@ -3842,6 +3842,8 @@ game_id,game_date,datetime_utc,season,postseason,status,status_state,home_team,a
 21719238.0,2027-04-11,2027-04-12T00:30:00.000Z,2026.0,False,2027-04-12T00:30:00Z,scheduled,Golden State Warriors,Utah Jazz,GSW,UTA,0,0,
 21719239.0,2027-04-11,2027-04-12T00:30:00.000Z,2026.0,False,2027-04-12T00:30:00Z,scheduled,LA Clippers,Sacramento Kings,LAC,SAC,0,0,
 21719240.0,2027-04-11,2027-04-12T00:30:00.000Z,2026.0,False,2027-04-12T00:30:00Z,scheduled,Los Angeles Lakers,Phoenix Suns,LAL,PHX,0,0,
+24974479.0,2026-12-04,2026-12-05T00:00Z,,False,Scheduled,in_progress,Atlanta Hawks,Philadelphia 76ers,ATL,PHI,0,0,espn
+24974480.0,2026-12-04,2026-12-05T02:30Z,,False,Scheduled,in_progress,Dallas Mavericks,San Antonio Spurs,DAL,SAS,0,0,espn
 401910024.0,2026-11-22,2026-11-22T00:30Z,,False,Final,final,New York Knicks,Portland Trail Blazers,NYK,POR,97,96,espn
 401910025.0,2026-11-22,2026-11-22T01:00Z,,False,Final,final,Dallas Mavericks,LA Clippers,DAL,LAC,110,100,espn
 401910026.0,2026-11-22,2026-11-22T01:00Z,,False,Final,final,Minnesota Timberwolves,Memphis Grizzlies,MIN,MEM,104,95,espn
