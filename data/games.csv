@@ -3842,8 +3842,8 @@ game_id,game_date,datetime_utc,season,postseason,status,status_state,home_team,a
 21719238.0,2027-04-11,2027-04-12T00:30:00.000Z,2026.0,False,2027-04-12T00:30:00Z,scheduled,Golden State Warriors,Utah Jazz,GSW,UTA,0,0,
 21719239.0,2027-04-11,2027-04-12T00:30:00.000Z,2026.0,False,2027-04-12T00:30:00Z,scheduled,LA Clippers,Sacramento Kings,LAC,SAC,0,0,
 21719240.0,2027-04-11,2027-04-12T00:30:00.000Z,2026.0,False,2027-04-12T00:30:00Z,scheduled,Los Angeles Lakers,Phoenix Suns,LAL,PHX,0,0,
-24974479.0,2026-12-04,2026-12-05T00:00Z,,False,In Progress,in_progress,Atlanta Hawks,Philadelphia 76ers,ATL,PHI,55,61,espn
-24974480.0,2026-12-04,2026-12-05T02:30Z,,False,Scheduled,in_progress,Dallas Mavericks,San Antonio Spurs,DAL,SAS,0,0,espn
+24974479.0,2026-12-04,2026-12-05T00:00Z,,False,Final,final,Atlanta Hawks,Philadelphia 76ers,ATL,PHI,107,98,espn
+24974480.0,2026-12-04,2026-12-05T02:30Z,,False,Final,final,Dallas Mavericks,San Antonio Spurs,DAL,SAS,122,129,espn
 24974481.0,2026-12-05,2026-12-06T00:30:00.000Z,2026.0,False,2026-12-06T00:30:00Z,scheduled,Detroit Pistons,Boston Celtics,DET,BOS,0,0,
 24974482.0,2026-12-05,2026-12-06T03:00:00.000Z,2026.0,False,2026-12-06T03:00:00Z,scheduled,Portland Trail Blazers,Memphis Grizzlies,POR,MEM,0,0,
 401910024.0,2026-11-22,2026-11-22T00:30Z,,False,Final,final,New York Knicks,Portland Trail Blazers,NYK,POR,97,96,espn
