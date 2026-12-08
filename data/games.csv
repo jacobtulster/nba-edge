@@ -3853,10 +3853,10 @@ game_id,game_date,datetime_utc,season,postseason,status,status_state,home_team,a
 24975410.0,2026-12-06,2026-12-07T00:00:00.000Z,2026.0,False,Final,final,Minnesota Timberwolves,LA Clippers,MIN,LAC,105,104,
 24975411.0,2026-12-06,2026-12-07T00:00:00.000Z,2026.0,False,Final,final,Oklahoma City Thunder,Los Angeles Lakers,OKC,LAL,113,117,
 24975412.0,2026-12-06,2026-12-07T02:00:00.000Z,2026.0,False,Final,final,Denver Nuggets,Sacramento Kings,DEN,SAC,115,102,
-24975413.0,2026-12-07,2026-12-08T00:00Z,,False,Scheduled,in_progress,Indiana Pacers,Miami Heat,IND,MIA,0,0,espn
-24975414.0,2026-12-07,2026-12-08T00:30Z,,False,Scheduled,in_progress,Toronto Raptors,Charlotte Hornets,TOR,CHA,0,0,espn
-24975415.0,2026-12-07,2026-12-08T01:00Z,,False,Scheduled,in_progress,Chicago Bulls,Brooklyn Nets,CHI,BKN,0,0,espn
-24975416.0,2026-12-07,2026-12-08T01:00Z,,False,Scheduled,in_progress,New Orleans Pelicans,Golden State Warriors,NOP,GSW,0,0,espn
+24975413.0,2026-12-07,2026-12-08T00:00Z,,False,Final,final,Indiana Pacers,Miami Heat,IND,MIA,138,110,espn
+24975414.0,2026-12-07,2026-12-08T00:30Z,,False,Final,final,Toronto Raptors,Charlotte Hornets,TOR,CHA,117,111,espn
+24975415.0,2026-12-07,2026-12-08T01:00Z,,False,Final,final,Chicago Bulls,Brooklyn Nets,CHI,BKN,91,118,espn
+24975416.0,2026-12-07,2026-12-08T01:00Z,,False,Final,final,New Orleans Pelicans,Golden State Warriors,NOP,GSW,119,120,espn
 401910024.0,2026-11-22,2026-11-22T00:30Z,,False,Final,final,New York Knicks,Portland Trail Blazers,NYK,POR,97,96,espn
 401910025.0,2026-11-22,2026-11-22T01:00Z,,False,Final,final,Dallas Mavericks,LA Clippers,DAL,LAC,110,100,espn
 401910026.0,2026-11-22,2026-11-22T01:00Z,,False,Final,final,Minnesota Timberwolves,Memphis Grizzlies,MIN,MEM,104,95,espn
