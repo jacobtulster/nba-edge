@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-11T05:17:12.389188+00:00",
+  "updatedAt": "2026-12-11T22:53:16.048430+00:00",
   "minEv": 0.0,
   "primaryMarket": "spread",
   "summary": {
-    "picks": 114,
+    "picks": 115,
     "graded": 114,
     "w": 65,
     "l": 49,
@@ -13,7 +13,7 @@
     "roi": 0.0946
   },
   "summary_ats": {
-    "picks": 114,
+    "picks": 115,
     "graded": 114,
     "w": 65,
     "l": 49,
@@ -4407,6 +4407,39 @@
     }
   ],
   "picks": [
+    {
+      "pickKey": "25248214|home|spread",
+      "matchupId": "2026-12-11|SAS|at|BOS|home|spread",
+      "loggedAt": "2026-12-11T22:53:10.422717+00:00",
+      "sport": "NBA",
+      "league": "NBA",
+      "date": "2026-12-11",
+      "game_id": 25248214,
+      "away": "San Antonio Spurs",
+      "home": "Boston Celtics",
+      "away_abbreviation": "SAS",
+      "home_abbreviation": "BOS",
+      "takeSide": "home",
+      "takeTeam": "BOS",
+      "side": "home",
+      "team": "BOS",
+      "market": "spread",
+      "point": 2.0,
+      "line": 2.0,
+      "decimal": 1.98,
+      "price": -102,
+      "lineSource": "odds-api",
+      "lineBook": "LowVig.ag",
+      "model_prob": 0.5629,
+      "ev": 0.1145,
+      "bucket": "pos_ev",
+      "result": null,
+      "profit": null,
+      "gradedAt": null,
+      "gradeSource": null,
+      "awayScore": null,
+      "homeScore": null
+    },
     {
       "pickKey": "25173183|home|ml",
       "matchupId": "2026-12-08|BOS|at|ATL|home|ml",
