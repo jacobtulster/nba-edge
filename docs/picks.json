@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-11T22:53:16.048430+00:00",
+  "updatedAt": "2026-12-12T12:08:43.245361+00:00",
   "minEv": 0.0,
   "primaryMarket": "spread",
   "summary": {
     "picks": 115,
-    "graded": 114,
-    "w": 65,
+    "graded": 115,
+    "w": 66,
     "l": 49,
     "p": 0,
-    "win_pct": 0.5702,
-    "profit_u": 10.78,
-    "roi": 0.0946
+    "win_pct": 0.5739,
+    "profit_u": 11.76,
+    "roi": 0.1023
   },
   "summary_ats": {
     "picks": 115,
-    "graded": 114,
-    "w": 65,
+    "graded": 115,
+    "w": 66,
     "l": 49,
     "p": 0,
-    "win_pct": 0.5702,
-    "profit_u": 10.78,
-    "roi": 0.0946
+    "win_pct": 0.5739,
+    "profit_u": 11.76,
+    "roi": 0.1023
   },
   "summary_ml": {
     "picks": 108,
@@ -1514,6 +1514,19 @@
       "cum": 10.78,
       "pos": 10.78,
       "neg": 0
+    },
+    {
+      "n": 115,
+      "when": "2026-12-12T12:08:43.243126+00:00",
+      "matchup": "SAS @ BOS",
+      "side": "home",
+      "team": "BOS",
+      "market": "spread",
+      "result": "W",
+      "profit": 0.98,
+      "cum": 11.76,
+      "pos": 11.76,
+      "neg": 0
     }
   ],
   "equity_ats": [
@@ -2998,6 +3011,19 @@
       "cum": 10.78,
       "pos": 10.78,
       "neg": 0
+    },
+    {
+      "n": 115,
+      "when": "2026-12-12T12:08:43.243126+00:00",
+      "matchup": "SAS @ BOS",
+      "side": "home",
+      "team": "BOS",
+      "market": "spread",
+      "result": "W",
+      "profit": 0.98,
+      "cum": 11.76,
+      "pos": 11.76,
+      "neg": 0
     }
   ],
   "equity_ml": [
@@ -4433,12 +4459,12 @@
       "model_prob": 0.5629,
       "ev": 0.1145,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "W",
+      "profit": 0.98,
+      "gradedAt": "2026-12-12T12:08:43.243126+00:00",
+      "gradeSource": "espn",
+      "awayScore": 84.0,
+      "homeScore": 94.0
     },
     {
       "pickKey": "25173183|home|ml",

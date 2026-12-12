@@ -3872,7 +3872,7 @@ game_id,game_date,datetime_utc,season,postseason,status,status_state,home_team,a
 25173195.0,2026-12-10,2026-12-11T00:00:00.000Z,2026.0,False,Final,final,Philadelphia 76ers,Detroit Pistons,PHI,DET,93,110,
 25175305.0,2026-12-08,2026-12-09T02:30:00.000Z,2026.0,False,Final,final,Memphis Grizzlies,San Antonio Spurs,MEM,SAS,91,109,
 25175318.0,2026-12-10,2026-12-11T01:00:00.000Z,2026.0,False,Final,final,Dallas Mavericks,Portland Trail Blazers,DAL,POR,129,95,
-25248214.0,2026-12-11,2026-12-12T01:00Z,,False,Scheduled,in_progress,Boston Celtics,San Antonio Spurs,BOS,SAS,0,0,espn
+25248214.0,2026-12-11,2026-12-12T01:00Z,,False,Final,final,Boston Celtics,San Antonio Spurs,BOS,SAS,94,84,espn
 401910024.0,2026-11-22,2026-11-22T00:30Z,,False,Final,final,New York Knicks,Portland Trail Blazers,NYK,POR,97,96,espn
 401910025.0,2026-11-22,2026-11-22T01:00Z,,False,Final,final,Dallas Mavericks,LA Clippers,DAL,LAC,110,100,espn
 401910026.0,2026-11-22,2026-11-22T01:00Z,,False,Final,final,Minnesota Timberwolves,Memphis Grizzlies,MIN,MEM,104,95,espn
