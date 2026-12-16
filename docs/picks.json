@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:04:17.582195+00:00",
+  "updatedAt": "2026-12-16T22:53:52.742588+00:00",
   "minEv": 0.0,
   "primaryMarket": "spread",
   "summary": {
@@ -23,7 +23,7 @@
     "roi": 0.0772
   },
   "summary_ml": {
-    "picks": 126,
+    "picks": 127,
     "graded": 116,
     "w": 51,
     "l": 65,
@@ -4745,6 +4745,39 @@
     }
   ],
   "picks": [
+    {
+      "pickKey": "21718282|home|ml",
+      "matchupId": "2026-12-16|DAL|at|BKN|home|ml",
+      "loggedAt": "2026-12-16T22:53:46.797126+00:00",
+      "sport": "NBA",
+      "league": "NBA",
+      "date": "2026-12-16",
+      "game_id": 21718282,
+      "away": "Dallas Mavericks",
+      "home": "Brooklyn Nets",
+      "away_abbreviation": "DAL",
+      "home_abbreviation": "BKN",
+      "takeSide": "home",
+      "takeTeam": "BKN",
+      "side": "home",
+      "team": "BKN",
+      "market": "ml",
+      "point": null,
+      "line": 162,
+      "decimal": 2.62,
+      "price": 162,
+      "lineSource": "odds-api",
+      "lineBook": "LowVig.ag",
+      "model_prob": 0.3873,
+      "ev": 0.0148,
+      "bucket": "pos_ev",
+      "result": null,
+      "profit": null,
+      "gradedAt": null,
+      "gradeSource": null,
+      "awayScore": null,
+      "homeScore": null
+    },
     {
       "pickKey": "21718281|home|ml",
       "matchupId": "2026-12-16|CLE|at|ORL|home|ml",
