@@ -2999,22 +2999,22 @@ game_id,game_date,datetime_utc,season,postseason,status,status_state,home_team,a
 21718274.0,2026-12-14,2026-12-15T03:00:00.000Z,2026.0,False,Final,final,Los Angeles Lakers,New Orleans Pelicans,LAL,NOP,111,103,
 21718275.0,2026-12-15,2026-12-16T01:00:00.000Z,2026.0,False,Final,final,Cleveland Cavaliers,San Antonio Spurs,CLE,SAS,113,117,
 21718276.0,2026-12-15,2026-12-16T04:00:00.000Z,2026.0,False,Final,final,Portland Trail Blazers,Denver Nuggets,POR,DEN,111,120,
-21718277.0,2026-12-16,2026-12-17T00:00Z,,False,Final,final,Boston Celtics,Washington Wizards,BOS,WAS,119,114,espn
-21718278.0,2026-12-16,2026-12-17T00:00Z,,False,Final,final,Charlotte Hornets,LA Clippers,CHA,LAC,109,86,espn
-21718279.0,2026-12-16,2026-12-17T00:00Z,,False,Final,final,Detroit Pistons,Phoenix Suns,DET,PHX,108,120,espn
-21718280.0,2026-12-16,2026-12-17T00:00Z,,False,Final,final,Indiana Pacers,Golden State Warriors,IND,GSW,129,106,espn
-21718281.0,2026-12-16,2026-12-17T00:00Z,,False,Final,final,Orlando Magic,Cleveland Cavaliers,ORL,CLE,112,130,espn
-21718282.0,2026-12-16,2026-12-17T00:30Z,,False,Final,final,Brooklyn Nets,Dallas Mavericks,BKN,DAL,118,124,espn
-21718283.0,2026-12-16,2026-12-17T00:30Z,,False,Final,final,Toronto Raptors,San Antonio Spurs,TOR,SAS,93,106,espn
-21718284.0,2026-12-16,2026-12-17T01:00Z,,False,Final,final,Chicago Bulls,Utah Jazz,CHI,UTA,131,96,espn
-21718285.0,2026-12-16,2026-12-17T01:00Z,,False,Final,final,Memphis Grizzlies,Miami Heat,MEM,MIA,113,106,espn
-21718286.0,2026-12-16,2026-12-17T01:00Z,,False,Final,final,New Orleans Pelicans,New York Knicks,NOP,NYK,113,114,espn
-21718288.0,2026-12-16,2026-12-17T01:00Z,,False,Final,final,Oklahoma City Thunder,Sacramento Kings,OKC,SAC,113,102,espn
-21718289.0,2026-12-16,2026-12-17T01:30Z,,False,Final,final,Houston Rockets,Milwaukee Bucks,HOU,MIL,122,111,espn
-21718290.0,2026-12-16,2026-12-17T02:47Z,,False,Final,final,Minnesota Timberwolves,Los Angeles Lakers,MIN,LAL,118,121,espn
-21718291.0,2026-12-17,2026-12-18T00:00:00.000Z,2026.0,False,2026-12-18T00:00:00Z,scheduled,Indiana Pacers,Portland Trail Blazers,IND,POR,0,0,
-21718292.0,2026-12-17,2026-12-18T00:00:00.000Z,2026.0,False,2026-12-18T00:00:00Z,scheduled,Philadelphia 76ers,Dallas Mavericks,PHI,DAL,0,0,
-21718293.0,2026-12-17,2026-12-18T02:00:00.000Z,2026.0,False,2026-12-18T02:00:00Z,scheduled,Denver Nuggets,Atlanta Hawks,DEN,ATL,0,0,
+21718277.0,2026-12-16,2026-12-17T00:00:00.000Z,2026.0,False,Final,final,Boston Celtics,Washington Wizards,BOS,WAS,119,114,
+21718278.0,2026-12-16,2026-12-17T00:00:00.000Z,2026.0,False,Final,final,Charlotte Hornets,LA Clippers,CHA,LAC,109,86,
+21718279.0,2026-12-16,2026-12-17T00:00:00.000Z,2026.0,False,Final,final,Detroit Pistons,Phoenix Suns,DET,PHX,108,120,
+21718280.0,2026-12-16,2026-12-17T00:00:00.000Z,2026.0,False,Final,final,Indiana Pacers,Golden State Warriors,IND,GSW,129,106,
+21718281.0,2026-12-16,2026-12-17T00:00:00.000Z,2026.0,False,Final,final,Orlando Magic,Cleveland Cavaliers,ORL,CLE,112,130,
+21718282.0,2026-12-16,2026-12-17T00:30:00.000Z,2026.0,False,Final,final,Brooklyn Nets,Dallas Mavericks,BKN,DAL,118,124,
+21718283.0,2026-12-16,2026-12-17T00:30:00.000Z,2026.0,False,Final,final,Toronto Raptors,San Antonio Spurs,TOR,SAS,93,106,
+21718284.0,2026-12-16,2026-12-17T01:00:00.000Z,2026.0,False,Final,final,Chicago Bulls,Utah Jazz,CHI,UTA,131,96,
+21718285.0,2026-12-16,2026-12-17T01:00:00.000Z,2026.0,False,Final,final,Memphis Grizzlies,Miami Heat,MEM,MIA,113,106,
+21718286.0,2026-12-16,2026-12-17T01:00:00.000Z,2026.0,False,Final,final,New Orleans Pelicans,New York Knicks,NOP,NYK,113,114,
+21718288.0,2026-12-16,2026-12-17T01:00:00.000Z,2026.0,False,Final,final,Oklahoma City Thunder,Sacramento Kings,OKC,SAC,113,102,
+21718289.0,2026-12-16,2026-12-17T01:30:00.000Z,2026.0,False,Final,final,Houston Rockets,Milwaukee Bucks,HOU,MIL,122,111,
+21718290.0,2026-12-16,2026-12-17T02:30:00.000Z,2026.0,False,Final,final,Minnesota Timberwolves,Los Angeles Lakers,MIN,LAL,118,121,
+21718291.0,2026-12-17,2026-12-18T00:00Z,,False,Scheduled,in_progress,Indiana Pacers,Portland Trail Blazers,IND,POR,0,0,espn
+21718292.0,2026-12-17,2026-12-18T00:00Z,,False,Scheduled,in_progress,Philadelphia 76ers,Dallas Mavericks,PHI,DAL,0,0,espn
+21718293.0,2026-12-17,2026-12-18T02:00Z,,False,Scheduled,in_progress,Denver Nuggets,Atlanta Hawks,DEN,ATL,0,0,espn
 21718294.0,2026-12-18,2026-12-19T00:00:00.000Z,2026.0,False,2026-12-19T00:00:00Z,scheduled,Charlotte Hornets,Oklahoma City Thunder,CHA,OKC,0,0,
 21718295.0,2026-12-18,2026-12-19T00:00:00.000Z,2026.0,False,2026-12-19T00:00:00Z,scheduled,Miami Heat,LA Clippers,MIA,LAC,0,0,
 21718296.0,2026-12-18,2026-12-19T00:00:00.000Z,2026.0,False,2026-12-19T00:00:00Z,scheduled,Washington Wizards,New York Knicks,WAS,NYK,0,0,
