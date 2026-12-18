@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T13:38:50.395936+00:00",
+  "updatedAt": "2026-12-18T18:38:30.636497+00:00",
   "minEv": 0.0,
   "primaryMarket": "spread",
   "summary": {
-    "picks": 155,
+    "picks": 156,
     "graded": 143,
     "w": 82,
     "l": 61,
@@ -13,7 +13,7 @@
     "roi": 0.1001
   },
   "summary_ats": {
-    "picks": 155,
+    "picks": 156,
     "graded": 143,
     "w": 82,
     "l": 61,
@@ -5473,6 +5473,39 @@
     }
   ],
   "picks": [
+    {
+      "pickKey": "21718301|home|spread",
+      "matchupId": "2026-12-18|GSW|at|TOR|home|spread",
+      "loggedAt": "2026-12-18T18:38:24.918642+00:00",
+      "sport": "NBA",
+      "league": "NBA",
+      "date": "2026-12-18",
+      "game_id": 21718301,
+      "away": "Golden State Warriors",
+      "home": "Toronto Raptors",
+      "away_abbreviation": "GSW",
+      "home_abbreviation": "TOR",
+      "takeSide": "home",
+      "takeTeam": "TOR",
+      "side": "home",
+      "team": "TOR",
+      "market": "spread",
+      "point": 2.5,
+      "line": 2.5,
+      "decimal": 1.94,
+      "price": -106,
+      "lineSource": "odds-api",
+      "lineBook": "LowVig.ag",
+      "model_prob": 0.6626,
+      "ev": 0.2855,
+      "bucket": "pos_ev",
+      "result": null,
+      "profit": null,
+      "gradedAt": null,
+      "gradeSource": null,
+      "awayScore": null,
+      "homeScore": null
+    },
     {
       "pickKey": "21718301|home|ml",
       "matchupId": "2026-12-18|GSW|at|TOR|home|ml",
