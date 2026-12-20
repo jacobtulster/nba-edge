@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-20T16:50:07.194127+00:00",
+  "updatedAt": "2026-12-20T20:27:53.025226+00:00",
   "minEv": 0.0,
   "primaryMarket": "spread",
   "summary": {
-    "picks": 176,
+    "picks": 177,
     "graded": 166,
     "w": 94,
     "l": 70,
@@ -13,7 +13,7 @@
     "roi": 0.0978
   },
   "summary_ats": {
-    "picks": 176,
+    "picks": 177,
     "graded": 166,
     "w": 94,
     "l": 70,
@@ -6344,6 +6344,39 @@
     }
   ],
   "picks": [
+    {
+      "pickKey": "21718311|home|spread",
+      "matchupId": "2026-12-20|WAS|at|BKN|home|spread",
+      "loggedAt": "2026-12-20T20:27:46.885723+00:00",
+      "sport": "NBA",
+      "league": "NBA",
+      "date": "2026-12-20",
+      "game_id": 21718311,
+      "away": "Washington Wizards",
+      "home": "Brooklyn Nets",
+      "away_abbreviation": "WAS",
+      "home_abbreviation": "BKN",
+      "takeSide": "home",
+      "takeTeam": "BKN",
+      "side": "home",
+      "team": "BKN",
+      "market": "spread",
+      "point": 3.5,
+      "line": 3.5,
+      "decimal": 1.89,
+      "price": -112,
+      "lineSource": "odds-api",
+      "lineBook": "DraftKings",
+      "model_prob": 0.7915,
+      "ev": 0.4958,
+      "bucket": "pos_ev",
+      "result": null,
+      "profit": null,
+      "gradedAt": null,
+      "gradeSource": null,
+      "awayScore": null,
+      "homeScore": null
+    },
     {
       "pickKey": "21718311|home|ml",
       "matchupId": "2026-12-20|WAS|at|BKN|home|ml",

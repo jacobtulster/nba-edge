@@ -3031,7 +3031,7 @@ game_id,game_date,datetime_utc,season,postseason,status,status_state,home_team,a
 21718308.0,2026-12-19,2026-12-20T00:00:00.000Z,2026.0,False,Final,final,Atlanta Hawks,Orlando Magic,ATL,ORL,99,91,
 21718309.0,2026-12-19,2026-12-20T01:00:00.000Z,2026.0,False,Final,final,Dallas Mavericks,Chicago Bulls,DAL,CHI,128,107,
 21718310.0,2026-12-19,2026-12-20T02:00:00.000Z,2026.0,False,Final,final,Denver Nuggets,Los Angeles Lakers,DEN,LAL,106,114,
-21718311.0,2026-12-20,2026-12-20T20:00Z,,False,Scheduled,in_progress,Brooklyn Nets,Washington Wizards,BKN,WAS,0,0,espn
+21718311.0,2026-12-20,2026-12-20T20:00Z,,False,In Progress,in_progress,Brooklyn Nets,Washington Wizards,BKN,WAS,15,19,espn
 21718312.0,2026-12-20,2026-12-20T20:30Z,,False,Scheduled,in_progress,Toronto Raptors,Houston Rockets,TOR,HOU,0,0,espn
 21718313.0,2026-12-20,2026-12-20T21:00Z,,False,Scheduled,in_progress,Memphis Grizzlies,Phoenix Suns,MEM,PHX,0,0,espn
 21718314.0,2026-12-20,2026-12-20T23:00Z,,False,Scheduled,in_progress,Cleveland Cavaliers,Utah Jazz,CLE,UTA,0,0,espn
