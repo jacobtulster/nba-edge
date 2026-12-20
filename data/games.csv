@@ -3027,8 +3027,8 @@ game_id,game_date,datetime_utc,season,postseason,status,status_state,home_team,a
 21718304.0,2026-12-18,2026-12-19T01:00:00.000Z,2026.0,False,Final,final,Minnesota Timberwolves,Los Angeles Lakers,MIN,LAL,116,131,
 21718305.0,2026-12-18,2026-12-19T01:00:00.000Z,2026.0,False,Final,final,New Orleans Pelicans,Sacramento Kings,NOP,SAC,112,123,
 21718306.0,2026-12-18,2026-12-19T01:00:00.000Z,2026.0,False,Final,final,San Antonio Spurs,Chicago Bulls,SAS,CHI,107,111,
-21718307.0,2026-12-19,2026-12-19T23:00Z,,False,Scheduled,in_progress,Charlotte Hornets,Portland Trail Blazers,CHA,POR,0,0,espn
-21718308.0,2026-12-19,2026-12-20T00:00Z,,False,Scheduled,in_progress,Atlanta Hawks,Orlando Magic,ATL,ORL,0,0,espn
+21718307.0,2026-12-19,2026-12-19T23:00Z,,False,In Progress,in_progress,Charlotte Hornets,Portland Trail Blazers,CHA,POR,63,57,espn
+21718308.0,2026-12-19,2026-12-20T00:00Z,,False,In Progress,in_progress,Atlanta Hawks,Orlando Magic,ATL,ORL,13,17,espn
 21718309.0,2026-12-19,2026-12-20T01:00Z,,False,Scheduled,in_progress,Dallas Mavericks,Chicago Bulls,DAL,CHI,0,0,espn
 21718310.0,2026-12-19,2026-12-20T02:00Z,,False,Scheduled,in_progress,Denver Nuggets,Los Angeles Lakers,DEN,LAL,0,0,espn
 21718311.0,2026-12-20,2026-12-20T20:00:00.000Z,2026.0,False,2026-12-20T20:00:00Z,scheduled,Brooklyn Nets,Washington Wizards,BKN,WAS,0,0,
