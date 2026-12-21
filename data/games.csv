@@ -3031,13 +3031,13 @@ game_id,game_date,datetime_utc,season,postseason,status,status_state,home_team,a
 21718308.0,2026-12-19,2026-12-20T00:00:00.000Z,2026.0,False,Final,final,Atlanta Hawks,Orlando Magic,ATL,ORL,99,91,
 21718309.0,2026-12-19,2026-12-20T01:00:00.000Z,2026.0,False,Final,final,Dallas Mavericks,Chicago Bulls,DAL,CHI,128,107,
 21718310.0,2026-12-19,2026-12-20T02:00:00.000Z,2026.0,False,Final,final,Denver Nuggets,Los Angeles Lakers,DEN,LAL,106,114,
-21718311.0,2026-12-20,2026-12-20T20:00Z,,False,In Progress,in_progress,Brooklyn Nets,Washington Wizards,BKN,WAS,15,19,espn
-21718312.0,2026-12-20,2026-12-20T20:30Z,,False,Scheduled,in_progress,Toronto Raptors,Houston Rockets,TOR,HOU,0,0,espn
-21718313.0,2026-12-20,2026-12-20T21:00Z,,False,Scheduled,in_progress,Memphis Grizzlies,Phoenix Suns,MEM,PHX,0,0,espn
-21718314.0,2026-12-20,2026-12-20T23:00Z,,False,Scheduled,in_progress,Cleveland Cavaliers,Utah Jazz,CLE,UTA,0,0,espn
-21718315.0,2026-12-20,2026-12-20T23:00Z,,False,Scheduled,in_progress,Miami Heat,Sacramento Kings,MIA,SAC,0,0,espn
-21718316.0,2026-12-20,2026-12-21T00:00Z,,False,Scheduled,in_progress,Atlanta Hawks,Oklahoma City Thunder,ATL,OKC,0,0,espn
-21718317.0,2026-12-20,2026-12-21T00:00Z,,False,Scheduled,in_progress,New Orleans Pelicans,San Antonio Spurs,NOP,SAS,0,0,espn
+21718311.0,2026-12-20,2026-12-20T20:00Z,,False,Final,final,Brooklyn Nets,Washington Wizards,BKN,WAS,105,102,espn
+21718312.0,2026-12-20,2026-12-20T20:30Z,,False,Final,final,Toronto Raptors,Houston Rockets,TOR,HOU,108,106,espn
+21718313.0,2026-12-20,2026-12-20T21:00Z,,False,Final,final,Memphis Grizzlies,Phoenix Suns,MEM,PHX,96,105,espn
+21718314.0,2026-12-20,2026-12-20T23:00Z,,False,Halftime,in_progress,Cleveland Cavaliers,Utah Jazz,CLE,UTA,65,62,espn
+21718315.0,2026-12-20,2026-12-20T23:00Z,,False,Halftime,in_progress,Miami Heat,Sacramento Kings,MIA,SAC,66,57,espn
+21718316.0,2026-12-20,2026-12-21T00:00Z,,False,In Progress,in_progress,Atlanta Hawks,Oklahoma City Thunder,ATL,OKC,2,0,espn
+21718317.0,2026-12-20,2026-12-21T00:00Z,,False,In Progress,in_progress,New Orleans Pelicans,San Antonio Spurs,NOP,SAS,2,2,espn
 21718318.0,2026-12-20,2026-12-21T01:00Z,,False,Scheduled,in_progress,Boston Celtics,Detroit Pistons,BOS,DET,0,0,espn
 21718319.0,2026-12-20,2026-12-21T01:00Z,,False,Scheduled,in_progress,Milwaukee Bucks,Golden State Warriors,MIL,GSW,0,0,espn
 21718320.0,2026-12-20,2026-12-21T03:00Z,,False,Scheduled,in_progress,LA Clippers,Indiana Pacers,LAC,IND,0,0,espn
