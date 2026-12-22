@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T13:29:50.805421+00:00",
+  "updatedAt": "2026-12-22T20:13:00.511357+00:00",
   "minEv": 0.0,
   "primaryMarket": "spread",
   "summary": {
-    "picks": 189,
+    "picks": 190,
     "graded": 187,
     "w": 107,
     "l": 78,
@@ -13,7 +13,7 @@
     "roi": 0.1087
   },
   "summary_ats": {
-    "picks": 189,
+    "picks": 190,
     "graded": 187,
     "w": 107,
     "l": 78,
@@ -7150,6 +7150,39 @@
     }
   ],
   "picks": [
+    {
+      "pickKey": "21718333|home|spread",
+      "matchupId": "2026-12-22|DET|at|OKC|home|spread",
+      "loggedAt": "2026-12-22T20:12:54.707122+00:00",
+      "sport": "NBA",
+      "league": "NBA",
+      "date": "2026-12-22",
+      "game_id": 21718333,
+      "away": "Detroit Pistons",
+      "home": "Oklahoma City Thunder",
+      "away_abbreviation": "DET",
+      "home_abbreviation": "OKC",
+      "takeSide": "home",
+      "takeTeam": "OKC",
+      "side": "home",
+      "team": "OKC",
+      "market": "spread",
+      "point": -1.0,
+      "line": -1.0,
+      "decimal": 1.93,
+      "price": -108,
+      "lineSource": "odds-api",
+      "lineBook": "LowVig.ag",
+      "model_prob": 0.5308,
+      "ev": 0.0244,
+      "bucket": "pos_ev",
+      "result": null,
+      "profit": null,
+      "gradedAt": null,
+      "gradeSource": null,
+      "awayScore": null,
+      "homeScore": null
+    },
     {
       "pickKey": "21718333|home|ml",
       "matchupId": "2026-12-22|DET|at|OKC|home|ml",
