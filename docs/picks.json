@@ -1,36 +1,36 @@
 {
-  "updatedAt": "2026-12-23T01:02:02.799164+00:00",
+  "updatedAt": "2026-12-23T08:19:46.656843+00:00",
   "minEv": 0.0,
   "primaryMarket": "spread",
   "summary": {
     "picks": 191,
-    "graded": 187,
-    "w": 107,
-    "l": 78,
+    "graded": 191,
+    "w": 108,
+    "l": 81,
     "p": 2,
-    "win_pct": 0.5784,
-    "profit_u": 20.32,
-    "roi": 0.1087
+    "win_pct": 0.5714,
+    "profit_u": 18.26,
+    "roi": 0.0956
   },
   "summary_ats": {
     "picks": 191,
-    "graded": 187,
-    "w": 107,
-    "l": 78,
+    "graded": 191,
+    "w": 108,
+    "l": 81,
     "p": 2,
-    "win_pct": 0.5784,
-    "profit_u": 20.32,
-    "roi": 0.1087
+    "win_pct": 0.5714,
+    "profit_u": 18.26,
+    "roi": 0.0956
   },
   "summary_ml": {
     "picks": 177,
-    "graded": 173,
-    "w": 77,
-    "l": 96,
+    "graded": 177,
+    "w": 78,
+    "l": 99,
     "p": 0,
-    "win_pct": 0.4451,
-    "profit_u": -5.01,
-    "roi": -0.029
+    "win_pct": 0.4407,
+    "profit_u": -6.69,
+    "roi": -0.0378
   },
   "equity": [
     {
@@ -2462,6 +2462,58 @@
       "profit": -1.0,
       "cum": 20.32,
       "pos": 20.32,
+      "neg": 0
+    },
+    {
+      "n": 188,
+      "when": "2026-12-23T08:19:46.654405+00:00",
+      "matchup": "DAL @ GSW",
+      "side": "home",
+      "team": "GSW",
+      "market": "spread",
+      "result": "L",
+      "profit": -1.0,
+      "cum": 19.32,
+      "pos": 19.32,
+      "neg": 0
+    },
+    {
+      "n": 189,
+      "when": "2026-12-23T08:19:46.654419+00:00",
+      "matchup": "DET @ OKC",
+      "side": "home",
+      "team": "OKC",
+      "market": "spread",
+      "result": "L",
+      "profit": -1.0,
+      "cum": 18.32,
+      "pos": 18.32,
+      "neg": 0
+    },
+    {
+      "n": 190,
+      "when": "2026-12-23T08:19:46.654458+00:00",
+      "matchup": "TOR @ WAS",
+      "side": "away",
+      "team": "TOR",
+      "market": "spread",
+      "result": "L",
+      "profit": -1.0,
+      "cum": 17.32,
+      "pos": 17.32,
+      "neg": 0
+    },
+    {
+      "n": 191,
+      "when": "2026-12-23T08:19:46.654497+00:00",
+      "matchup": "DAL @ GSW",
+      "side": "away",
+      "team": "DAL",
+      "market": "spread",
+      "result": "W",
+      "profit": 0.94,
+      "cum": 18.26,
+      "pos": 18.26,
       "neg": 0
     }
   ],
@@ -4896,6 +4948,58 @@
       "cum": 20.32,
       "pos": 20.32,
       "neg": 0
+    },
+    {
+      "n": 188,
+      "when": "2026-12-23T08:19:46.654405+00:00",
+      "matchup": "DAL @ GSW",
+      "side": "home",
+      "team": "GSW",
+      "market": "spread",
+      "result": "L",
+      "profit": -1.0,
+      "cum": 19.32,
+      "pos": 19.32,
+      "neg": 0
+    },
+    {
+      "n": 189,
+      "when": "2026-12-23T08:19:46.654419+00:00",
+      "matchup": "DET @ OKC",
+      "side": "home",
+      "team": "OKC",
+      "market": "spread",
+      "result": "L",
+      "profit": -1.0,
+      "cum": 18.32,
+      "pos": 18.32,
+      "neg": 0
+    },
+    {
+      "n": 190,
+      "when": "2026-12-23T08:19:46.654458+00:00",
+      "matchup": "TOR @ WAS",
+      "side": "away",
+      "team": "TOR",
+      "market": "spread",
+      "result": "L",
+      "profit": -1.0,
+      "cum": 17.32,
+      "pos": 17.32,
+      "neg": 0
+    },
+    {
+      "n": 191,
+      "when": "2026-12-23T08:19:46.654497+00:00",
+      "matchup": "DAL @ GSW",
+      "side": "away",
+      "team": "DAL",
+      "market": "spread",
+      "result": "W",
+      "profit": 0.94,
+      "cum": 18.26,
+      "pos": 18.26,
+      "neg": 0
     }
   ],
   "equity_ml": [
@@ -7147,6 +7251,58 @@
       "cum": -5.01,
       "pos": 0,
       "neg": -5.01
+    },
+    {
+      "n": 174,
+      "when": "2026-12-23T08:19:46.654380+00:00",
+      "matchup": "DAL @ GSW",
+      "side": "home",
+      "team": "GSW",
+      "market": "ml",
+      "result": "L",
+      "profit": -1.0,
+      "cum": -6.01,
+      "pos": 0,
+      "neg": -6.01
+    },
+    {
+      "n": 175,
+      "when": "2026-12-23T08:19:46.654432+00:00",
+      "matchup": "DET @ OKC",
+      "side": "home",
+      "team": "OKC",
+      "market": "ml",
+      "result": "L",
+      "profit": -1.0,
+      "cum": -7.01,
+      "pos": 0,
+      "neg": -7.01
+    },
+    {
+      "n": 176,
+      "when": "2026-12-23T08:19:46.654445+00:00",
+      "matchup": "TOR @ WAS",
+      "side": "away",
+      "team": "TOR",
+      "market": "ml",
+      "result": "L",
+      "profit": -1.0,
+      "cum": -8.01,
+      "pos": 0,
+      "neg": -8.01
+    },
+    {
+      "n": 177,
+      "when": "2026-12-23T08:19:46.654474+00:00",
+      "matchup": "DAL @ GSW",
+      "side": "away",
+      "team": "DAL",
+      "market": "ml",
+      "result": "W",
+      "profit": 1.32,
+      "cum": -6.69,
+      "pos": 0,
+      "neg": -6.69
     }
   ],
   "picks": [
@@ -7176,12 +7332,12 @@
       "model_prob": 0.4729,
       "ev": 0.1207,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "L",
+      "profit": -1.0,
+      "gradedAt": "2026-12-23T08:19:46.654380+00:00",
+      "gradeSource": "espn",
+      "awayScore": 128.0,
+      "homeScore": 118.0
     },
     {
       "pickKey": "21718334|home|spread",
@@ -7209,12 +7365,12 @@
       "model_prob": 0.636,
       "ev": 0.2656,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "L",
+      "profit": -1.0,
+      "gradedAt": "2026-12-23T08:19:46.654405+00:00",
+      "gradeSource": "espn",
+      "awayScore": 128.0,
+      "homeScore": 118.0
     },
     {
       "pickKey": "21718333|home|spread",
@@ -7242,12 +7398,12 @@
       "model_prob": 0.5308,
       "ev": 0.0244,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "L",
+      "profit": -1.0,
+      "gradedAt": "2026-12-23T08:19:46.654419+00:00",
+      "gradeSource": "espn",
+      "awayScore": 127.0,
+      "homeScore": 117.0
     },
     {
       "pickKey": "21718333|home|ml",
@@ -7275,12 +7431,12 @@
       "model_prob": 0.5855,
       "ev": 0.0715,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "L",
+      "profit": -1.0,
+      "gradedAt": "2026-12-23T08:19:46.654432+00:00",
+      "gradeSource": "espn",
+      "awayScore": 127.0,
+      "homeScore": 117.0
     },
     {
       "pickKey": "21718332|away|ml",
@@ -7308,12 +7464,12 @@
       "model_prob": 0.6342,
       "ev": 0.2558,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "L",
+      "profit": -1.0,
+      "gradedAt": "2026-12-23T08:19:46.654445+00:00",
+      "gradeSource": "espn",
+      "awayScore": 102.0,
+      "homeScore": 109.0
     },
     {
       "pickKey": "21718332|away|spread",
@@ -7341,12 +7497,12 @@
       "model_prob": 0.6841,
       "ev": 0.3271,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "L",
+      "profit": -1.0,
+      "gradedAt": "2026-12-23T08:19:46.654458+00:00",
+      "gradeSource": "espn",
+      "awayScore": 102.0,
+      "homeScore": 109.0
     },
     {
       "pickKey": "21718334|away|ml",
@@ -7374,12 +7530,12 @@
       "model_prob": 0.5271,
       "ev": 0.223,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "W",
+      "profit": 1.32,
+      "gradedAt": "2026-12-23T08:19:46.654474+00:00",
+      "gradeSource": "espn",
+      "awayScore": 128.0,
+      "homeScore": 118.0
     },
     {
       "pickKey": "21718334|away|spread",
@@ -7407,12 +7563,12 @@
       "model_prob": 0.7082,
       "ev": 0.3738,
       "bucket": "pos_ev",
-      "result": null,
-      "profit": null,
-      "gradedAt": null,
-      "gradeSource": null,
-      "awayScore": null,
-      "homeScore": null
+      "result": "W",
+      "profit": 0.94,
+      "gradedAt": "2026-12-23T08:19:46.654497+00:00",
+      "gradeSource": "espn",
+      "awayScore": 128.0,
+      "homeScore": 118.0
     },
     {
       "pickKey": "21718329|home|ml",
