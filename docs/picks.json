@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T16:18:05.818494+00:00",
+  "updatedAt": "2026-12-23T21:50:08.995588+00:00",
   "minEv": 0.0,
   "primaryMarket": "spread",
   "summary": {
@@ -23,7 +23,7 @@
     "roi": 0.0956
   },
   "summary_ml": {
-    "picks": 189,
+    "picks": 190,
     "graded": 177,
     "w": 78,
     "l": 99,
@@ -7306,6 +7306,39 @@
     }
   ],
   "picks": [
+    {
+      "pickKey": "21718340|away|ml",
+      "matchupId": "2026-12-23|CHI|at|MIA|away|ml",
+      "loggedAt": "2026-12-23T21:50:03.417784+00:00",
+      "sport": "NBA",
+      "league": "NBA",
+      "date": "2026-12-23",
+      "game_id": 21718340,
+      "away": "Chicago Bulls",
+      "home": "Miami Heat",
+      "away_abbreviation": "CHI",
+      "home_abbreviation": "MIA",
+      "takeSide": "away",
+      "takeTeam": "CHI",
+      "side": "away",
+      "team": "CHI",
+      "market": "ml",
+      "point": null,
+      "line": 290,
+      "decimal": 3.9,
+      "price": 290,
+      "lineSource": "odds-api",
+      "lineBook": "FanDuel",
+      "model_prob": 0.2585,
+      "ev": 0.0082,
+      "bucket": "pos_ev",
+      "result": null,
+      "profit": null,
+      "gradedAt": null,
+      "gradeSource": null,
+      "awayScore": null,
+      "homeScore": null
+    },
     {
       "pickKey": "21718336|home|ml",
       "matchupId": "2026-12-23|CHA|at|ORL|home|ml",
