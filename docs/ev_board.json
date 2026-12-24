@@ -1,5 +1,5 @@
 {
-  "generated_at_et": "2026-12-24 12:00:38 EST",
+  "generated_at_et": "2026-12-24 17:28:57 EST",
   "date": "2026-12-24",
   "season": 2026,
   "model": "Model B (win prob \u2192 spread cover)",
@@ -9,8 +9,8 @@
   "primary_market": "spread",
   "training_games": 2911,
   "odds_quota": {
-    "requests_remaining": "332",
-    "requests_used": "168"
+    "requests_remaining": "328",
+    "requests_used": "172"
   },
   "game_count": 0,
   "games": [],
