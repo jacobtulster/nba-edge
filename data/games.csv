@@ -2651,9 +2651,9 @@ game_id,game_date,datetime_utc,season,postseason,status,status_state,home_team,a
 21717861.0,2026-10-22,2026-10-23T01:30:00.000Z,2026.0,False,Final,final,Oklahoma City Thunder,Denver Nuggets,OKC,DEN,96,84,
 21717862.0,2026-10-23,2026-10-23T23:00:00.000Z,2026.0,False,Final,final,Boston Celtics,New York Knicks,BOS,NYK,107,103,
 21717863.0,2026-10-23,2026-10-24T01:30:00.000Z,2026.0,False,Final,final,San Antonio Spurs,Houston Rockets,SAS,HOU,110,114,
-21717864.0,2026-12-25,2026-12-25T17:00Z,,False,Scheduled,in_progress,New York Knicks,San Antonio Spurs,NYK,SAS,0,0,espn
-21717865.0,2026-12-25,2026-12-25T19:30Z,,False,Scheduled,in_progress,Boston Celtics,Miami Heat,BOS,MIA,0,0,espn
-21717866.0,2026-12-25,2026-12-25T22:00Z,,False,Scheduled,in_progress,Los Angeles Lakers,Philadelphia 76ers,LAL,PHI,0,0,espn
+21717864.0,2026-12-25,2026-12-25T17:00Z,,False,Final,final,New York Knicks,San Antonio Spurs,NYK,SAS,91,93,espn
+21717865.0,2026-12-25,2026-12-25T19:30Z,,False,Final,final,Boston Celtics,Miami Heat,BOS,MIA,131,85,espn
+21717866.0,2026-12-25,2026-12-25T22:00Z,,False,In Progress,in_progress,Los Angeles Lakers,Philadelphia 76ers,LAL,PHI,22,7,espn
 21717867.0,2026-12-25,2026-12-26T01:00Z,,False,Scheduled,in_progress,Minnesota Timberwolves,Oklahoma City Thunder,MIN,OKC,0,0,espn
 21717868.0,2026-12-25,2026-12-26T03:30Z,,False,Scheduled,in_progress,Golden State Warriors,Denver Nuggets,GSW,DEN,0,0,espn
 21717922.0,2026-10-21,2026-10-21T23:00:00.000Z,2026.0,False,Final,final,Orlando Magic,Atlanta Hawks,ORL,ATL,125,132,
