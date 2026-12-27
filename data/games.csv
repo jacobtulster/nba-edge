@@ -3077,12 +3077,12 @@ game_id,game_date,datetime_utc,season,postseason,status,status_state,home_team,a
 21718361.0,2026-12-26,2026-12-27T01:00:00.000Z,2026.0,False,Final,final,Chicago Bulls,Detroit Pistons,CHI,DET,106,115,
 21718362.0,2026-12-26,2026-12-27T01:00:00.000Z,2026.0,False,Final,final,Dallas Mavericks,Phoenix Suns,DAL,PHX,117,109,
 21718363.0,2026-12-26,2026-12-27T03:30:00.000Z,2026.0,False,Final,final,LA Clippers,Memphis Grizzlies,LAC,MEM,100,122,
-21718364.0,2026-12-27,2026-12-27T20:30Z,,False,Scheduled,in_progress,Houston Rockets,Oklahoma City Thunder,HOU,OKC,0,0,espn
-21718365.0,2026-12-27,2026-12-27T23:00Z,,False,Scheduled,in_progress,Cleveland Cavaliers,Washington Wizards,CLE,WAS,0,0,espn
-21718366.0,2026-12-27,2026-12-27T23:00Z,,False,Scheduled,in_progress,Miami Heat,Charlotte Hornets,MIA,CHA,0,0,espn
-21718367.0,2026-12-27,2026-12-27T23:00Z,,False,Scheduled,in_progress,New York Knicks,Brooklyn Nets,NYK,BKN,0,0,espn
-21718368.0,2026-12-27,2026-12-27T23:00Z,,False,Scheduled,in_progress,Orlando Magic,Milwaukee Bucks,ORL,MIL,0,0,espn
-21718369.0,2026-12-27,2026-12-27T23:00Z,,False,Scheduled,in_progress,Sacramento Kings,Utah Jazz,SAC,UTA,0,0,espn
+21718364.0,2026-12-27,2026-12-27T20:30Z,,False,Final,final,Houston Rockets,Oklahoma City Thunder,HOU,OKC,102,119,espn
+21718365.0,2026-12-27,2026-12-27T23:00Z,,False,In Progress,in_progress,Cleveland Cavaliers,Washington Wizards,CLE,WAS,22,22,espn
+21718366.0,2026-12-27,2026-12-27T23:00Z,,False,In Progress,in_progress,Miami Heat,Charlotte Hornets,MIA,CHA,27,20,espn
+21718367.0,2026-12-27,2026-12-27T23:00Z,,False,In Progress,in_progress,New York Knicks,Brooklyn Nets,NYK,BKN,20,23,espn
+21718368.0,2026-12-27,2026-12-27T23:00Z,,False,In Progress,in_progress,Orlando Magic,Milwaukee Bucks,ORL,MIL,27,17,espn
+21718369.0,2026-12-27,2026-12-27T23:00Z,,False,In Progress,in_progress,Sacramento Kings,Utah Jazz,SAC,UTA,18,35,espn
 21718370.0,2026-12-27,2026-12-28T00:00Z,,False,Scheduled,in_progress,Detroit Pistons,Portland Trail Blazers,DET,POR,0,0,espn
 21718371.0,2026-12-27,2026-12-28T00:00Z,,False,Scheduled,in_progress,San Antonio Spurs,Atlanta Hawks,SAS,ATL,0,0,espn
 21718372.0,2026-12-27,2026-12-28T01:00Z,,False,Scheduled,in_progress,Denver Nuggets,Indiana Pacers,DEN,IND,0,0,espn
