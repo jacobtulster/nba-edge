@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-27T14:14:03.459762+00:00",
+  "updatedAt": "2026-12-27T19:26:19.919064+00:00",
   "minEv": 0.0,
   "primaryMarket": "spread",
   "summary": {
-    "picks": 240,
+    "picks": 241,
     "graded": 228,
     "w": 128,
     "l": 98,
@@ -13,7 +13,7 @@
     "roi": 0.0867
   },
   "summary_ats": {
-    "picks": 240,
+    "picks": 241,
     "graded": 228,
     "w": 128,
     "l": 98,
@@ -8697,6 +8697,39 @@
     }
   ],
   "picks": [
+    {
+      "pickKey": "21718370|home|spread",
+      "matchupId": "2026-12-27|POR|at|DET|home|spread",
+      "loggedAt": "2026-12-27T19:26:14.125949+00:00",
+      "sport": "NBA",
+      "league": "NBA",
+      "date": "2026-12-27",
+      "game_id": 21718370,
+      "away": "Portland Trail Blazers",
+      "home": "Detroit Pistons",
+      "away_abbreviation": "POR",
+      "home_abbreviation": "DET",
+      "takeSide": "home",
+      "takeTeam": "DET",
+      "side": "home",
+      "team": "DET",
+      "market": "spread",
+      "point": -1.5,
+      "line": -1.5,
+      "decimal": 1.91,
+      "price": -110,
+      "lineSource": "odds-api",
+      "lineBook": "MyBookie.ag",
+      "model_prob": 0.5549,
+      "ev": 0.0599,
+      "bucket": "pos_ev",
+      "result": null,
+      "profit": null,
+      "gradedAt": null,
+      "gradeSource": null,
+      "awayScore": null,
+      "homeScore": null
+    },
     {
       "pickKey": "21718368|home|ml",
       "matchupId": "2026-12-27|MIL|at|ORL|home|ml",
