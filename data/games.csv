@@ -3071,12 +3071,12 @@ game_id,game_date,datetime_utc,season,postseason,status,status_state,home_team,a
 21718349.0,2026-12-23,2026-12-24T03:30:00.000Z,2026.0,False,Final,final,LA Clippers,Golden State Warriors,LAC,GSW,114,109,
 21718355.0,2026-12-26,2026-12-26T18:00Z,,False,Final,final,Washington Wizards,Portland Trail Blazers,WAS,POR,123,113,espn
 21718356.0,2026-12-26,2026-12-26T20:30Z,,False,Final,final,Atlanta Hawks,Charlotte Hornets,ATL,CHA,107,111,espn
-21718357.0,2026-12-26,2026-12-26T22:00Z,,False,In Progress,in_progress,Utah Jazz,Indiana Pacers,UTA,IND,106,110,espn
-21718358.0,2026-12-26,2026-12-26T23:00Z,,False,Halftime,in_progress,Brooklyn Nets,New Orleans Pelicans,BKN,NOP,57,55,espn
-21718359.0,2026-12-26,2026-12-27T00:00Z,,False,In Progress,in_progress,Orlando Magic,Toronto Raptors,ORL,TOR,11,9,espn
-21718361.0,2026-12-26,2026-12-27T01:00Z,,False,Scheduled,in_progress,Chicago Bulls,Detroit Pistons,CHI,DET,0,0,espn
-21718362.0,2026-12-26,2026-12-27T01:00Z,,False,Scheduled,in_progress,Dallas Mavericks,Phoenix Suns,DAL,PHX,0,0,espn
-21718363.0,2026-12-26,2026-12-27T03:30Z,,False,Scheduled,in_progress,LA Clippers,Memphis Grizzlies,LAC,MEM,0,0,espn
+21718357.0,2026-12-26,2026-12-26T22:00Z,,False,Final,final,Utah Jazz,Indiana Pacers,UTA,IND,114,118,espn
+21718358.0,2026-12-26,2026-12-26T23:00Z,,False,Final,final,Brooklyn Nets,New Orleans Pelicans,BKN,NOP,113,110,espn
+21718359.0,2026-12-26,2026-12-27T00:00Z,,False,Final,final,Orlando Magic,Toronto Raptors,ORL,TOR,94,84,espn
+21718361.0,2026-12-26,2026-12-27T01:00Z,,False,Final,final,Chicago Bulls,Detroit Pistons,CHI,DET,106,115,espn
+21718362.0,2026-12-26,2026-12-27T01:00Z,,False,Final,final,Dallas Mavericks,Phoenix Suns,DAL,PHX,117,109,espn
+21718363.0,2026-12-26,2026-12-27T03:30Z,,False,Final,final,LA Clippers,Memphis Grizzlies,LAC,MEM,100,122,espn
 21718364.0,2026-12-27,2026-12-27T20:30:00.000Z,2026.0,False,2026-12-27T20:30:00Z,scheduled,Houston Rockets,Oklahoma City Thunder,HOU,OKC,0,0,
 21718365.0,2026-12-27,2026-12-27T23:00:00.000Z,2026.0,False,2026-12-27T23:00:00Z,scheduled,Cleveland Cavaliers,Washington Wizards,CLE,WAS,0,0,
 21718366.0,2026-12-27,2026-12-27T23:00:00.000Z,2026.0,False,2026-12-27T23:00:00Z,scheduled,Miami Heat,Charlotte Hornets,MIA,CHA,0,0,
