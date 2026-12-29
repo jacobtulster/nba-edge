@@ -3089,19 +3089,19 @@ game_id,game_date,datetime_utc,season,postseason,status,status_state,home_team,a
 21718373.0,2026-12-27,2026-12-28T01:30:00.000Z,2026.0,False,Final,final,Golden State Warriors,Minnesota Timberwolves,GSW,MIN,105,104,
 21718374.0,2026-12-27,2026-12-28T02:00:00.000Z,2026.0,False,Final,final,LA Clippers,Philadelphia 76ers,LAC,PHI,117,119,
 21718375.0,2026-12-27,2026-12-28T02:00:00.000Z,2026.0,False,Final,final,Los Angeles Lakers,Memphis Grizzlies,LAL,MEM,110,98,
-21718376.0,2026-12-28,2026-12-29T00:30Z,,False,Final,final,Toronto Raptors,New Orleans Pelicans,TOR,NOP,108,95,espn
-21718377.0,2026-12-28,2026-12-29T01:00Z,,False,Final,final,Boston Celtics,Cleveland Cavaliers,BOS,CLE,134,120,espn
-21718378.0,2026-12-28,2026-12-29T02:00Z,,False,Final,final,Phoenix Suns,Golden State Warriors,PHX,GSW,110,107,espn
-21718379.0,2026-12-28,2026-12-29T03:30Z,,False,In Progress,in_progress,Denver Nuggets,Minnesota Timberwolves,DEN,MIN,88,100,espn
-21718381.0,2026-12-29,2026-12-30T00:00:00.000Z,2026.0,False,2026-12-30T00:00:00Z,scheduled,Atlanta Hawks,Chicago Bulls,ATL,CHI,0,0,
-21718382.0,2026-12-29,2026-12-30T00:00:00.000Z,2026.0,False,2026-12-30T00:00:00Z,scheduled,Charlotte Hornets,Orlando Magic,CHA,ORL,0,0,
-21718383.0,2026-12-29,2026-12-30T00:00:00.000Z,2026.0,False,2026-12-30T00:00:00Z,scheduled,Indiana Pacers,LA Clippers,IND,LAC,0,0,
-21718384.0,2026-12-29,2026-12-30T01:00:00.000Z,2026.0,False,2026-12-30T01:00:00Z,scheduled,Dallas Mavericks,Miami Heat,DAL,MIA,0,0,
-21718385.0,2026-12-29,2026-12-30T01:00:00.000Z,2026.0,False,2026-12-30T01:00:00Z,scheduled,Memphis Grizzlies,San Antonio Spurs,MEM,SAS,0,0,
-21718386.0,2026-12-29,2026-12-30T01:00:00.000Z,2026.0,False,2026-12-30T01:00:00Z,scheduled,Oklahoma City Thunder,Milwaukee Bucks,OKC,MIL,0,0,
-21718387.0,2026-12-29,2026-12-30T03:00:00.000Z,2026.0,False,2026-12-30T03:00:00Z,scheduled,Portland Trail Blazers,Brooklyn Nets,POR,BKN,0,0,
-21718388.0,2026-12-29,2026-12-30T03:00:00.000Z,2026.0,False,2026-12-30T03:00:00Z,scheduled,Sacramento Kings,Philadelphia 76ers,SAC,PHI,0,0,
-21718389.0,2026-12-29,2026-12-30T03:30:00.000Z,2026.0,False,2026-12-30T03:30:00Z,scheduled,Los Angeles Lakers,Houston Rockets,LAL,HOU,0,0,
+21718376.0,2026-12-28,2026-12-29T00:30:00.000Z,2026.0,False,Final,final,Toronto Raptors,New Orleans Pelicans,TOR,NOP,108,95,
+21718377.0,2026-12-28,2026-12-29T01:00:00.000Z,2026.0,False,Final,final,Boston Celtics,Cleveland Cavaliers,BOS,CLE,134,120,
+21718378.0,2026-12-28,2026-12-29T02:00:00.000Z,2026.0,False,Final,final,Phoenix Suns,Golden State Warriors,PHX,GSW,110,107,
+21718379.0,2026-12-28,2026-12-29T03:30:00.000Z,2026.0,False,Final,final,Denver Nuggets,Minnesota Timberwolves,DEN,MIN,101,113,
+21718381.0,2026-12-29,2026-12-30T00:00Z,,False,Scheduled,in_progress,Atlanta Hawks,Chicago Bulls,ATL,CHI,0,0,espn
+21718382.0,2026-12-29,2026-12-30T00:00Z,,False,Scheduled,in_progress,Charlotte Hornets,Orlando Magic,CHA,ORL,0,0,espn
+21718383.0,2026-12-29,2026-12-30T00:00Z,,False,Scheduled,in_progress,Indiana Pacers,LA Clippers,IND,LAC,0,0,espn
+21718384.0,2026-12-29,2026-12-30T01:00Z,,False,Scheduled,in_progress,Dallas Mavericks,Miami Heat,DAL,MIA,0,0,espn
+21718385.0,2026-12-29,2026-12-30T01:00Z,,False,Scheduled,in_progress,Memphis Grizzlies,San Antonio Spurs,MEM,SAS,0,0,espn
+21718386.0,2026-12-29,2026-12-30T01:00Z,,False,Scheduled,in_progress,Oklahoma City Thunder,Milwaukee Bucks,OKC,MIL,0,0,espn
+21718387.0,2026-12-29,2026-12-30T03:00Z,,False,Scheduled,in_progress,Portland Trail Blazers,Brooklyn Nets,POR,BKN,0,0,espn
+21718388.0,2026-12-29,2026-12-30T03:00Z,,False,Scheduled,in_progress,Sacramento Kings,Philadelphia 76ers,SAC,PHI,0,0,espn
+21718389.0,2026-12-29,2026-12-30T03:30Z,,False,Scheduled,in_progress,Los Angeles Lakers,Houston Rockets,LAL,HOU,0,0,espn
 21718390.0,2026-12-30,2026-12-31T00:00:00.000Z,2026.0,False,2026-12-31T00:00:00Z,scheduled,Detroit Pistons,New Orleans Pelicans,DET,NOP,0,0,
 21718392.0,2026-12-30,2026-12-31T00:30:00.000Z,2026.0,False,2026-12-31T00:30:00Z,scheduled,Toronto Raptors,Washington Wizards,TOR,WAS,0,0,
 21718393.0,2026-12-30,2026-12-31T01:00:00.000Z,2026.0,False,2026-12-31T01:00:00Z,scheduled,Chicago Bulls,Boston Celtics,CHI,BOS,0,0,
