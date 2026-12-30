@@ -3093,12 +3093,12 @@ game_id,game_date,datetime_utc,season,postseason,status,status_state,home_team,a
 21718377.0,2026-12-28,2026-12-29T01:00:00.000Z,2026.0,False,Final,final,Boston Celtics,Cleveland Cavaliers,BOS,CLE,134,120,
 21718378.0,2026-12-28,2026-12-29T02:00:00.000Z,2026.0,False,Final,final,Phoenix Suns,Golden State Warriors,PHX,GSW,110,107,
 21718379.0,2026-12-28,2026-12-29T03:30:00.000Z,2026.0,False,Final,final,Denver Nuggets,Minnesota Timberwolves,DEN,MIN,101,113,
-21718381.0,2026-12-29,2026-12-30T00:00Z,,False,Scheduled,in_progress,Atlanta Hawks,Chicago Bulls,ATL,CHI,0,0,espn
-21718382.0,2026-12-29,2026-12-30T00:00Z,,False,Scheduled,in_progress,Charlotte Hornets,Orlando Magic,CHA,ORL,0,0,espn
-21718383.0,2026-12-29,2026-12-30T00:00Z,,False,Scheduled,in_progress,Indiana Pacers,LA Clippers,IND,LAC,0,0,espn
-21718384.0,2026-12-29,2026-12-30T01:00Z,,False,Scheduled,in_progress,Dallas Mavericks,Miami Heat,DAL,MIA,0,0,espn
-21718385.0,2026-12-29,2026-12-30T01:00Z,,False,Scheduled,in_progress,Memphis Grizzlies,San Antonio Spurs,MEM,SAS,0,0,espn
-21718386.0,2026-12-29,2026-12-30T01:00Z,,False,Scheduled,in_progress,Oklahoma City Thunder,Milwaukee Bucks,OKC,MIL,0,0,espn
+21718381.0,2026-12-29,2026-12-30T00:00Z,,False,In Progress,in_progress,Atlanta Hawks,Chicago Bulls,ATL,CHI,108,106,espn
+21718382.0,2026-12-29,2026-12-30T00:00Z,,False,In Progress,in_progress,Charlotte Hornets,Orlando Magic,CHA,ORL,97,77,espn
+21718383.0,2026-12-29,2026-12-30T00:00Z,,False,In Progress,in_progress,Indiana Pacers,LA Clippers,IND,LAC,107,114,espn
+21718384.0,2026-12-29,2026-12-30T01:00Z,,False,Halftime,in_progress,Dallas Mavericks,Miami Heat,DAL,MIA,69,43,espn
+21718385.0,2026-12-29,2026-12-30T01:00Z,,False,In Progress,in_progress,Memphis Grizzlies,San Antonio Spurs,MEM,SAS,42,74,espn
+21718386.0,2026-12-29,2026-12-30T01:00Z,,False,In Progress,in_progress,Oklahoma City Thunder,Milwaukee Bucks,OKC,MIL,69,47,espn
 21718387.0,2026-12-29,2026-12-30T03:00Z,,False,Scheduled,in_progress,Portland Trail Blazers,Brooklyn Nets,POR,BKN,0,0,espn
 21718388.0,2026-12-29,2026-12-30T03:00Z,,False,Scheduled,in_progress,Sacramento Kings,Philadelphia 76ers,SAC,PHI,0,0,espn
 21718389.0,2026-12-29,2026-12-30T03:30Z,,False,Scheduled,in_progress,Los Angeles Lakers,Houston Rockets,LAL,HOU,0,0,espn
