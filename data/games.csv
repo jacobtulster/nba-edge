@@ -3114,9 +3114,9 @@ game_id,game_date,datetime_utc,season,postseason,status,status_state,home_team,a
 21718400.0,2026-12-31,2026-12-31T20:00Z,,False,Final,final,Indiana Pacers,Orlando Magic,IND,ORL,110,135,espn
 21718401.0,2026-12-31,2026-12-31T21:00Z,,False,Final,final,Minnesota Timberwolves,Denver Nuggets,MIN,DEN,114,123,espn
 21718402.0,2026-12-31,2026-12-31T23:00Z,,False,Final,final,Sacramento Kings,Brooklyn Nets,SAC,BKN,105,129,espn
-21718403.0,2026-12-31,2027-01-01T01:00Z,,False,In Progress,in_progress,New Orleans Pelicans,Los Angeles Lakers,NOP,LAL,65,75,espn
-21718404.0,2026-12-31,2027-01-01T01:00Z,,False,In Progress,in_progress,Oklahoma City Thunder,Miami Heat,OKC,MIA,59,56,espn
-21718406.0,2026-12-31,2027-01-01T02:00Z,,False,In Progress,in_progress,Phoenix Suns,New York Knicks,PHX,NYK,14,15,espn
+21718403.0,2026-12-31,2027-01-01T01:00Z,,False,Final,final,New Orleans Pelicans,Los Angeles Lakers,NOP,LAL,111,116,espn
+21718404.0,2026-12-31,2027-01-01T01:00Z,,False,Final,final,Oklahoma City Thunder,Miami Heat,OKC,MIA,114,109,espn
+21718406.0,2026-12-31,2027-01-01T02:00Z,,False,Final,final,Phoenix Suns,New York Knicks,PHX,NYK,121,102,espn
 21718407.0,2027-01-01,2027-01-01T22:00:00.000Z,2026.0,False,2027-01-01T22:00:00Z,scheduled,Washington Wizards,San Antonio Spurs,WAS,SAS,0,0,
 21718408.0,2027-01-01,2027-01-02T00:30:00.000Z,2026.0,False,2027-01-02T00:30:00Z,scheduled,Detroit Pistons,Orlando Magic,DET,ORL,0,0,
 21718409.0,2027-01-01,2027-01-02T00:30:00.000Z,2026.0,False,2027-01-02T00:30:00Z,scheduled,Toronto Raptors,LA Clippers,TOR,LAC,0,0,
