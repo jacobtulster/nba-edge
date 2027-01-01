@@ -3108,21 +3108,21 @@ game_id,game_date,datetime_utc,season,postseason,status,status_state,home_team,a
 21718394.0,2026-12-30,2026-12-31T02:00:00.000Z,2026.0,False,Final,final,Phoenix Suns,Philadelphia 76ers,PHX,PHI,123,117,
 21718395.0,2026-12-30,2026-12-31T02:00:00.000Z,2026.0,False,Final,final,Utah Jazz,New York Knicks,UTA,NYK,111,115,
 21718396.0,2026-12-30,2026-12-31T03:00:00.000Z,2026.0,False,Final,final,Golden State Warriors,Houston Rockets,GSW,HOU,106,105,
-21718397.0,2026-12-31,2026-12-31T18:00Z,,False,Final,final,Charlotte Hornets,San Antonio Spurs,CHA,SAS,93,115,espn
-21718398.0,2026-12-31,2026-12-31T20:00Z,,False,Final,final,Atlanta Hawks,Milwaukee Bucks,ATL,MIL,128,111,espn
-21718399.0,2026-12-31,2026-12-31T20:00Z,,False,Final,final,Cleveland Cavaliers,LA Clippers,CLE,LAC,135,123,espn
-21718400.0,2026-12-31,2026-12-31T20:00Z,,False,Final,final,Indiana Pacers,Orlando Magic,IND,ORL,110,135,espn
-21718401.0,2026-12-31,2026-12-31T21:00Z,,False,Final,final,Minnesota Timberwolves,Denver Nuggets,MIN,DEN,114,123,espn
-21718402.0,2026-12-31,2026-12-31T23:00Z,,False,Final,final,Sacramento Kings,Brooklyn Nets,SAC,BKN,105,129,espn
-21718403.0,2026-12-31,2027-01-01T01:00Z,,False,Final,final,New Orleans Pelicans,Los Angeles Lakers,NOP,LAL,111,116,espn
-21718404.0,2026-12-31,2027-01-01T01:00Z,,False,Final,final,Oklahoma City Thunder,Miami Heat,OKC,MIA,114,109,espn
-21718406.0,2026-12-31,2027-01-01T02:00Z,,False,Final,final,Phoenix Suns,New York Knicks,PHX,NYK,121,102,espn
-21718407.0,2027-01-01,2027-01-01T22:00:00.000Z,2026.0,False,2027-01-01T22:00:00Z,scheduled,Washington Wizards,San Antonio Spurs,WAS,SAS,0,0,
-21718408.0,2027-01-01,2027-01-02T00:30:00.000Z,2026.0,False,2027-01-02T00:30:00Z,scheduled,Detroit Pistons,Orlando Magic,DET,ORL,0,0,
-21718409.0,2027-01-01,2027-01-02T00:30:00.000Z,2026.0,False,2027-01-02T00:30:00Z,scheduled,Toronto Raptors,LA Clippers,TOR,LAC,0,0,
-21718410.0,2027-01-01,2027-01-02T01:00:00.000Z,2026.0,False,2027-01-02T01:00:00Z,scheduled,Milwaukee Bucks,Philadelphia 76ers,MIL,PHI,0,0,
-21718411.0,2027-01-01,2027-01-02T01:30:00.000Z,2026.0,False,2027-01-02T01:30:00Z,scheduled,Houston Rockets,Dallas Mavericks,HOU,DAL,0,0,
-21718412.0,2027-01-01,2027-01-02T02:30:00.000Z,2026.0,False,2027-01-02T02:30:00Z,scheduled,Utah Jazz,Boston Celtics,UTA,BOS,0,0,
+21718397.0,2026-12-31,2026-12-31T18:00:00.000Z,2026.0,False,Final,final,Charlotte Hornets,San Antonio Spurs,CHA,SAS,93,115,
+21718398.0,2026-12-31,2026-12-31T20:00:00.000Z,2026.0,False,Final,final,Atlanta Hawks,Milwaukee Bucks,ATL,MIL,128,111,
+21718399.0,2026-12-31,2026-12-31T20:00:00.000Z,2026.0,False,Final,final,Cleveland Cavaliers,LA Clippers,CLE,LAC,135,123,
+21718400.0,2026-12-31,2026-12-31T20:00:00.000Z,2026.0,False,Final,final,Indiana Pacers,Orlando Magic,IND,ORL,110,135,
+21718401.0,2026-12-31,2026-12-31T21:00:00.000Z,2026.0,False,Final,final,Minnesota Timberwolves,Denver Nuggets,MIN,DEN,114,123,
+21718402.0,2026-12-31,2026-12-31T23:00:00.000Z,2026.0,False,Final,final,Sacramento Kings,Brooklyn Nets,SAC,BKN,105,129,
+21718403.0,2026-12-31,2027-01-01T01:00:00.000Z,2026.0,False,Final,final,New Orleans Pelicans,Los Angeles Lakers,NOP,LAL,111,116,
+21718404.0,2026-12-31,2027-01-01T01:00:00.000Z,2026.0,False,Final,final,Oklahoma City Thunder,Miami Heat,OKC,MIA,114,109,
+21718406.0,2026-12-31,2027-01-01T02:00:00.000Z,2026.0,False,Final,final,Phoenix Suns,New York Knicks,PHX,NYK,121,102,
+21718407.0,2027-01-01,2027-01-01T22:00Z,,False,Scheduled,in_progress,Washington Wizards,San Antonio Spurs,WAS,SAS,0,0,espn
+21718408.0,2027-01-01,2027-01-02T00:30Z,,False,Scheduled,in_progress,Detroit Pistons,Orlando Magic,DET,ORL,0,0,espn
+21718409.0,2027-01-01,2027-01-02T00:30Z,,False,Scheduled,in_progress,Toronto Raptors,LA Clippers,TOR,LAC,0,0,espn
+21718410.0,2027-01-01,2027-01-02T01:00Z,,False,Scheduled,in_progress,Milwaukee Bucks,Philadelphia 76ers,MIL,PHI,0,0,espn
+21718411.0,2027-01-01,2027-01-02T01:30Z,,False,Scheduled,in_progress,Houston Rockets,Dallas Mavericks,HOU,DAL,0,0,espn
+21718412.0,2027-01-01,2027-01-02T02:30Z,,False,Scheduled,in_progress,Utah Jazz,Boston Celtics,UTA,BOS,0,0,espn
 21718413.0,2027-01-02,2027-01-02T18:00:00.000Z,2026.0,False,2027-01-02T18:00:00Z,scheduled,Charlotte Hornets,Cleveland Cavaliers,CHA,CLE,0,0,
 21718415.0,2027-01-02,2027-01-02T22:00:00.000Z,2026.0,False,2027-01-02T22:00:00Z,scheduled,Denver Nuggets,New York Knicks,DEN,NYK,0,0,
 21718416.0,2027-01-02,2027-01-03T00:00:00.000Z,2026.0,False,2027-01-03T00:00:00Z,scheduled,Indiana Pacers,Minnesota Timberwolves,IND,MIN,0,0,
