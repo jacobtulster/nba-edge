@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T15:04:46.840717+00:00",
+  "updatedAt": "2027-01-02T20:30:28.642384+00:00",
   "minEv": 0.0,
   "primaryMarket": "spread",
   "summary": {
@@ -23,7 +23,7 @@
     "roi": 0.0574
   },
   "summary_ml": {
-    "picks": 271,
+    "picks": 272,
     "graded": 262,
     "w": 116,
     "l": 146,
@@ -10725,6 +10725,39 @@
     }
   ],
   "picks": [
+    {
+      "pickKey": "21718421|home|ml",
+      "matchupId": "2027-01-02|UTA|at|OKC|home|ml",
+      "loggedAt": "2027-01-02T20:30:19.884452+00:00",
+      "sport": "NBA",
+      "league": "NBA",
+      "date": "2027-01-02",
+      "game_id": 21718421,
+      "away": "Utah Jazz",
+      "home": "Oklahoma City Thunder",
+      "away_abbreviation": "UTA",
+      "home_abbreviation": "OKC",
+      "takeSide": "home",
+      "takeTeam": "OKC",
+      "side": "home",
+      "team": "OKC",
+      "market": "ml",
+      "point": null,
+      "line": -500,
+      "decimal": 1.2,
+      "price": -500,
+      "lineSource": "odds-api",
+      "lineBook": "FanDuel",
+      "model_prob": 0.85,
+      "ev": 0.02,
+      "bucket": "pos_ev",
+      "result": null,
+      "profit": null,
+      "gradedAt": null,
+      "gradeSource": null,
+      "awayScore": null,
+      "homeScore": null
+    },
     {
       "pickKey": "21718415|home|ml",
       "matchupId": "2027-01-02|NYK|at|DEN|home|ml",

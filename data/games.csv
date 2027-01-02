@@ -3123,7 +3123,7 @@ game_id,game_date,datetime_utc,season,postseason,status,status_state,home_team,a
 21718410.0,2027-01-01,2027-01-02T01:00:00.000Z,2026.0,False,Final,final,Milwaukee Bucks,Philadelphia 76ers,MIL,PHI,101,113,
 21718411.0,2027-01-01,2027-01-02T01:30:00.000Z,2026.0,False,Final,final,Houston Rockets,Dallas Mavericks,HOU,DAL,104,114,
 21718412.0,2027-01-01,2027-01-02T02:30:00.000Z,2026.0,False,Final,final,Utah Jazz,Boston Celtics,UTA,BOS,107,121,
-21718413.0,2027-01-02,2027-01-02T18:00Z,,False,Scheduled,in_progress,Charlotte Hornets,Cleveland Cavaliers,CHA,CLE,0,0,espn
+21718413.0,2027-01-02,2027-01-02T18:00Z,,False,In Progress,in_progress,Charlotte Hornets,Cleveland Cavaliers,CHA,CLE,115,117,espn
 21718415.0,2027-01-02,2027-01-02T22:00Z,,False,Scheduled,in_progress,Denver Nuggets,New York Knicks,DEN,NYK,0,0,espn
 21718416.0,2027-01-02,2027-01-03T00:00Z,,False,Scheduled,in_progress,Indiana Pacers,Minnesota Timberwolves,IND,MIN,0,0,espn
 21718417.0,2027-01-02,2027-01-03T00:00Z,,False,Scheduled,in_progress,New Orleans Pelicans,Miami Heat,NOP,MIA,0,0,espn
